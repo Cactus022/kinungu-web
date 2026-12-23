@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kinungu Secondary School – O-Level, Igunga</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <a href="index.html" class="logo">Kinungu <span>O-Level</span></a>
+            <button id="menuBtn" aria-label="Toggle navigation">☰</button>
+            <nav id="nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="student-form.html">Apply</a>
+                <a href="students.html">Students</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <div class="eyebrow">Ordinary Level Secondary School &middot; Form I–IV</div>
+            <h1>Kinungu Secondary School</h1>
+            <p>Foundational O-Level secondary education in Igunga, Tabora—building strong literacy, numeracy, scientific thinking, and character.</p>
+            <a href="admissions.html" class="btn">Explore Admissions</a>
+            <div class="hero-meta">
+                <span><strong>Postal:</strong> P.O. Box 90, Igunga, Tabora</span>
+                <span><strong>Level:</strong> Ordinary Level (CSEE Track)</span>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="eyebrow">About the School</div>
+            <h2>Grounded in Discipline &amp; Core Learning</h2>
+            <p>Kinungu Secondary School serves learners entering Form I through Form IV in the Igunga district of Tabora Region. Our teachers focus on clear classroom instruction, regular assessments, and steady preparation for the Certificate of Secondary Education Examination (CSEE).</p>
+        </section>
+
+        <section id="programs">
+            <div class="eyebrow">Curriculum</div>
+            <h2>Ordinary Level Core Subjects</h2>
+            <ul class="subject-grid">
+                <li>Civics</li>
+                <li>Basic Mathematics</li>
+                <li>English Language</li>
+                <li>Kiswahili</li>
+                <li>Biology</li>
+                <li>Chemistry</li>
+                <li>Physics</li>
+                <li>Geography</li>
+                <li>History</li>
+                <li>Bookkeeping</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <div class="eyebrow">Get in Touch</div>
+            <h2>School Office</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <p><strong>Postal Address</strong>P.O. Box 90, Igunga, Tabora, Tanzania</p>
+                    <p><strong>Telephone</strong>+255 712 345 678</p>
+                    <p><strong>Email</strong>info@kinungusec.ac.tz</p>
+                </div>
+                <form id="contactForm">
+                    <input type="text" id="cname" placeholder="Parent or guardian full name" required />
+                    <input type="email" id="cemail" placeholder="Email address" required />
+                    <textarea id="cmsg" placeholder="Write your inquiry..." required></textarea>
+                    <button type="submit">Send Inquiry</button>
+                    <p id="contactFeedback" class="feedback">✓ Inquiry received by the school office.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kinungu Secondary School &middot; P.O. Box 90, Igunga, Tabora</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
